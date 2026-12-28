@@ -1,0 +1,74 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HolaWorld — One World. One Community.</title>
+<meta name="claude:search" content="Сайт Minecraft-проекта HolaWorld в тёмном блочном стиле. Здесь есть информация о проекте, руководство, структура, новости, магазин и ссылки на соцсети.">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#110b24;--panel:#1d1440;--line:#3b2b73;--text:#f2eefc;--dim:#b6abd9;--gold:#ffb627;--goldd:#a9660a;--grass:#5fd35f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--text);font:16px/1.6 Rubik,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:4px solid var(--line);display:flex;gap:20px;padding:14px 20px;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--dim);text-decoration:none}nav a:hover{color:var(--gold)}nav b{font:14px/1.8 "Press Start 2P",monospace;color:var(--gold)}
+h1,h2{font-family:"Press Start 2P",monospace;line-height:1.5}
+h1{font-size:clamp(28px,8vw,68px);text-shadow:5px 5px 0 var(--goldd)}
+h2{font-size:clamp(17px,4vw,26px);margin-bottom:24px}h3{font-size:19px;color:var(--gold)}
+header{text-align:center;padding:80px 20px 0;background:linear-gradient(#110b24,#3a2070 70%,#8a3d7a)}
+header p{max-width:620px;margin:20px auto;color:var(--text)}
+.btn{display:inline-block;margin:6px;padding:14px 22px;background:var(--gold);color:#221300;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-family:inherit;font-size:16px;box-shadow:inset -4px -4px 0 var(--goldd),inset 4px 4px 0 #ffe39a}
+.btn.alt{background:#6b52c9;color:#fff;box-shadow:inset -4px -4px 0 #402d87,inset 4px 4px 0 #9d88ee}
+.btn:hover{filter:brightness(1.1)}.btn:active{transform:translateY(3px)}
+a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+canvas{display:block;width:100%;height:150px;margin-top:30px;image-rendering:pixelated}
+section{max-width:1000px;margin:auto;padding:64px 20px 0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.box{background:var(--panel);border:4px solid var(--line);padding:20px}
+ul{padding-left:20px;margin-top:8px;color:var(--dim)}li::marker{content:"▪ ";color:var(--grass)}
+.dim{color:var(--dim)}p+p{margin-top:10px}
+footer{text-align:center;margin-top:70px;padding:40px 20px;border-top:8px solid var(--grass);background:#3a2718}
+</style></head><body>
+<nav><b>HW</b><a href="#about">О проекте</a><a href="#lead">Руководство и персонал</a><a href="#struct">Структура</a><a href="#news">Новости</a><a href="#community">Сообщество</a><a href="#contacts">Контакты</a><a href="https://holaworld.fun" target="_blank" rel="noopener">Магазин</a></nav>
+<header><h1>HolaWorld</h1><p><b>One World. One Community.</b></p>
+<p>HolaWorld — независимый цифровой проект, объединяющий игровую деятельность, развитие онлайн-сообщества и взаимодействие участников.</p>
+<a class="btn" href="https://dc.gg/holaworld" target="_blank" rel="noopener">Присоединиться к Discord</a>
+<a class="btn alt" href="https://holaworld.fun" target="_blank" rel="noopener">Открыть магазин</a>
+<canvas id="land" width="240" height="30" aria-hidden="true"></canvas></header>
+
+<section id="about"><h2>О проекте</h2>
+<p>Мы стремимся создать узнаваемый проект с собственной организационной структурой, визуальной идентичностью и долгосрочными целями развития. Основной язык сообщества: русский.</p>
+<div class="grid" style="margin-top:20px">
+<div class="box"><h3>История</h3><ul><li>20 ноября 2026 — начало разработки</li><li>1 декабря 2026 — официальное открытие</li></ul></div>
+<div class="box"><h3>Миссия</h3><p class="dim">Развивать HolaWorld, расширять сообщество, совершенствовать проект и создавать новые возможности для его участников.</p></div>
+<div class="box"><h3>Видение</h3><p class="dim">Сделать HolaWorld самостоятельным, узнаваемым и качественным проектом, который выделяется среди других в игровом сообществе.</p></div>
+<div class="box"><h3>Ценности</h3><ul><li>Развитие: постоянное совершенствование проекта</li><li>Сообщество: внимание к участникам и взаимодействию между ними</li><li>Ответственность: организованное управление и соблюдение правил</li><li>Идентичность: собственный бренд, стиль и принципы</li><li>Качество</li></ul></div></div></section>
+
+<section id="lead"><h2>Руководство и персонал</h2>
+<p>Руководство обеспечивает общее управление, организацию деятельности и стратегическое развитие проекта.</p>
+<div class="grid" style="margin-top:20px">
+<div class="box"><h3>Senco Pavlo</h3><p>Founder &amp; Official Project Representative</p><ul><li>Общее руководство проектом</li><li>Окончательные решения по ключевым вопросам</li><li>Публичное представительство HolaWorld</li><li>Социальные сети и коммуникации</li><li>Взаимодействие с сообществом</li><li>Официальные новости и объявления</li></ul></div>
+<div class="box"><h3>Yulchiev Askar</h3><p>Co-Founder</p><ul><li>Участие в управлении проектом</li><li>Организация развития HolaWorld</li><li>Координация команды и организационных процессов</li><li>Участие в принятии решений</li><li>Контроль организационных процессов</li></ul></div>
+<div class="box"><h3>Raman Raimbekov</h3><p>Founder &amp; Hosting Manager</p><ul><li>Публичное представительство</li><li>Ведение социальных сетей</li><li>Публикация новостей</li><li>Общение с сообществом</li></ul></div></div></section>
+
+<section id="struct"><h2>Структура проекта</h2><div class="grid">
+<div class="box"><h3>ПП — персонал проекта</h3><p class="dim">Официальный персонал HolaWorld. Сейчас: Founder, Co-Founder, Official Project Representative. Состав может расширяться.</p></div>
+<div class="box"><h3>КП — команда проекта</h3><p class="dim">Игровая администрация, не входит в ПП: модераторы, администраторы, главные администраторы и другие игровые должности.</p></div>
+<div class="box"><h3>ДКП — донатная команда</h3><p class="dim">Категория приобретаемых игровых прав. Не является должностью, подразделением персонала или управленческой структурой.</p></div></div>
+<p style="margin-top:16px">ПП, КП и организационные процессы находятся под руководством Founder и Co-Founder. Окончательное решение по ключевым вопросам принимает Founder.</p></section>
+
+<section id="news"><h2>Новости</h2><div class="box"><p>Здесь публикуются официальные объявления, новости проекта, информация о развитии, важные изменения и обновления для сообщества.</p><p class="dim">Новые публикации появятся по мере развития проекта. Следите за официальными каналами.</p></div></section>
+
+<section id="community"><h2>Сообщество</h2><p>HolaWorld — это не только проект, но и сообщество участников, объединённых общим интересом.</p><p>
+<a class="btn alt" href="https://dc.gg/holaworld" target="_blank" rel="noopener">Discord</a>
+<a class="btn alt" href="https://t.me/holaworld0" target="_blank" rel="noopener">Telegram</a>
+<a class="btn alt" href="https://www.tiktok.com/@pavlik4.7432" target="_blank" rel="noopener">TikTok</a></p></section>
+
+<section id="contacts"><h2>Контакты</h2><div class="box"><p>Официальные обращения, вопросы и предложения:</p><p><a href="mailto:holaworld15@gmail.com" style="color:var(--gold)">holaworld15@gmail.com</a></p><button class="btn" id="copy">Скопировать почту</button></div></section>
+<footer><b>HolaWorld</b><br>One World. One Community.</footer>
+<script>
+const c=document.getElementById('land').getContext('2d');
+for(let x=0;x<60;x++){const h=Math.round(3+2*Math.sin(x/5)+Math.sin(x/2));
+for(let y=h;y<8;y++){c.fillStyle=y==h?'#5fd35f':y<h+2?'#8a5a34':'#3a2718';c.fillRect(x*4,y*4-2,4,4)}
+if(x%13==6){c.fillStyle='#6b4224';c.fillRect(x*4+1,h*4-8,2,6);c.fillStyle='#2f9e57';c.fillRect(x*4-4,h*4-14,12,7)}}
+c.fillStyle='#3a2718';c.fillRect(0,29,240,1);
+const b=document.getElementById('copy');b.onclick=()=>navigator.clipboard.writeText('holaworld15@gmail.com').then(()=>b.textContent='Почта скопирована').catch(()=>b.textContent='Выделите адрес и скопируйте вручную');
+</script></body></html>
